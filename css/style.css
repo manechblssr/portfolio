@@ -1,0 +1,480 @@
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+:root {
+  --creme: #FAF5EC;
+  --blanc-casse: #FFFDF8;
+  --beige: #F3EBDD;
+  --rose: #F5E7E7;
+  --bordeaux: #6B1E2E;
+  --or: #C9A24B;
+  --encre: #2B1B17;
+  --gris: #9A8A80;
+
+  --bs-primary-base: #6B1E2E;
+  --bs-primary-bg: #6B1E2E;
+  --bs-primary-contrast: #F5E7E7;
+  --bs-primary-fg: #6B1E2E;
+  --bs-primary-border: #6B1E2E;
+}
+
+body {
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--encre);
+  background-color: var(--creme);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+h1, h2 {
+  color: var(--bordeaux);
+  margin-bottom: 24px;
+}
+
+h3 {
+  margin-bottom: 12px;
+}
+
+p {
+  color: var(--bordeaux);
+  margin-bottom: 12px;
+}
+
+a {
+  color: var(--or);
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 1rem 0;
+  background-color: var(--creme);
+}
+
+.onglets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  width: fit-content;
+  padding: 0 1.5rem;
+  background-color: var(--rose);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.onglets .lien {
+  display: block;
+  padding: 1rem;
+  color: var(--encre);
+  text-decoration: none;
+  border-bottom: 3px solid var(--or);
+  border-radius: 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.onglets .lien:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--or);
+}
+
+.onglets .lien:active {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.onglets .lien.actif {
+  font-weight: 700;
+  color: var(--bordeaux);
+  border-bottom: 3px solid var(--bordeaux);
+  background: transparent;
+}
+
+.btn-solid.theme-primary {
+  display: inline-block;
+  padding: 10px 22px;
+  border: 2px solid var(--bordeaux);
+  border-radius: 5px;
+  background-color: var(--bordeaux);
+  color: var(--rose);
+  font-family: inherit;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-solid.theme-primary:hover {
+  background-color: var(--or);
+  border-color: var(--or);
+  color: var(--encre);
+}
+
+footer {
+  background-color: var(--rose);
+  padding: 16px;
+  text-align: center;
+  margin-top: 32px;
+}
+
+footer p {
+  margin: 0;
+}
+
+.presentation {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 24px;
+  background-color: var(--beige);
+  border-radius: 60px;
+}
+
+.photo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.composition {
+  position: relative;
+  width: 300px;
+  height: 360px;
+  margin: 40px;
+}
+
+.composition img {
+  position: absolute;
+}
+
+.feuille {
+  top: 92%;
+  left: 5%;
+  width: 80%;
+  z-index: 0;
+  transform: rotate(10deg);
+}
+
+.fond {
+  top: 13%;
+  left: 15%;
+  width: 70%;
+  height: 74%;
+  z-index: 1;
+}
+
+.cadre {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+.couronne {
+  top: 0;
+  left: 25%;
+  width: 50%;
+  z-index: 3;
+  transform: rotate(-5deg);
+}
+
+.bras {
+  top: 25%;
+  right: -25%;
+  width: 75%;
+  z-index: 4;
+}
+
+.prenom {
+  position: relative;
+  z-index: 5;
+  margin-top: -20px;
+  left: -10px;
+  font-family: "Herr Von Muellerhoff", cursive;
+  font-size: 34px;
+  color: #2B1B17;
+  text-align: center;
+  transform: rotate(10deg);
+}
+
+.texte {
+  flex: 1;
+  padding: 24px;
+  background-color: var(--bordeaux);
+  border-radius: 40px;
+}
+
+.texte p {
+  margin: 0;
+  color: var(--rose);
+  text-align: center;
+}
+
+.parcours {
+  margin-top: 48px;
+}
+
+.etapes {
+  row-gap: 24px;
+}
+
+.etape {
+  background-color: var(--blanc-casse);
+  border: none;
+  border-left: 4px solid var(--bordeaux);
+  border-radius: 25px;
+}
+
+.etape .card-body {
+  padding: 24px;
+}
+
+.annee {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--bordeaux);
+}
+
+.diplome {
+  font-size: 15px;
+  color: var(--encre);
+}
+
+.note {
+  margin: 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--or);
+}
+
+.projets {
+  row-gap: 28px;
+}
+
+.projet {
+  width: 100%;
+  background-color: var(--bordeaux);
+  border: none;
+  border-radius: 40px;
+  color: var(--rose);
+}
+
+.projet .card-body {
+  padding: 24px;
+}
+
+.projet h2,
+.projet p {
+  color: var(--rose);
+}
+
+.projet h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.technos {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.description {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid var(--or);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.projet .btn-solid.theme-primary {
+  border-color: var(--or);
+}
+
+.centre {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.contact p {
+  color: var(--encre);
+}
+
+.liens {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.liens a {
+  display: block;
+  padding: 14px 16px;
+  background-color: var(--blanc-casse);
+  border: 1px solid var(--gris);
+  border-radius: 12px;
+  color: var(--encre);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.liens a:hover {
+  border-color: var(--or);
+}
+
+.liens span {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--bordeaux);
+}
+
+.formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 32px;
+  background-color: var(--blanc-casse);
+  border: 1px solid var(--gris);
+  border-radius: 12px;
+}
+
+.duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.formulaire label,
+.formulaire legend {
+  font-weight: 700;
+  color: var(--bordeaux);
+}
+
+.formulaire legend {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.formulaire fieldset {
+  border: none;
+}
+
+.formulaire .form-control {
+  border: 1px solid var(--gris);
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  color: var(--encre);
+}
+
+.choix {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.formulaire .choix label,
+.formulaire .defilement label {
+  font-weight: 400;
+  color: var(--encre);
+  cursor: pointer;
+}
+
+.precision {
+  display: none;
+  padding-left: 16px;
+  border-left: 3px solid var(--or);
+}
+
+form:has(#autre:checked) .precision {
+  display: block;
+}
+
+.discret {
+  font-size: 14px;
+}
+
+.defilement {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 16px;
+  height: 280px;
+  overflow-y: scroll;
+  padding: 8px;
+  border: 1px solid var(--gris);
+  border-radius: 8px;
+  background-color: var(--creme);
+}
+
+.envoi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  padding-top: 20px;
+  border-top: 1px solid var(--gris);
+}
+
+.envoi p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .navigation {
+    flex-wrap: wrap;
+  }
+
+  .presentation {
+    flex-direction: column;
+    gap: 16px;
+    border-radius: 30px;
+  }
+
+  .composition {
+    width: 240px;
+    height: 290px;
+    margin: 20px;
+  }
+
+  .projet {
+    border-radius: 32px;
+  }
+
+  .formulaire {
+    padding: 20px;
+  }
+
+  .duo,
+  .defilement {
+    grid-template-columns: 1fr;
+  }
+}

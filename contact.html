@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Manech Blossier</title>
+    <link href="https://fonts.googleapis.com/css2?family=Herr+Von+Muellerhoff&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+
+    <header>
+        <nav class="navbar navigation">
+            <div class="nav onglets">
+                <a class="lien" href="index.html">Accueil</a>
+                <a class="lien" href="project.html">Projets</a>
+                <a class="lien actif" href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5 contact">
+        <div class="row g-7">
+            <section class="col-12 md:col-4">
+                <h1>Me contacter</h1>
+                <p>Écrivez-moi par mail, ou remplissez le formulaire.</p>
+                <ul class="liens">
+                    <li><a href="mailto:manech.blossier@manech.fun"><span>Email</span>manech.blossier@manech.fun</a></li>
+                    <li><a href="https://github.com/manechblssr" target="_blank" rel="noopener"><span>GitHub</span>manechblssr</a></li>
+                </ul>
+            </section>
+
+            <div class="col-12 md:col-8">
+                <form action="https://formsubmit.co/manech.blossier@manech.fun" method="POST" class="formulaire">
+                    <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+                    <input type="hidden" name="_next" value="https://portfolio.manech.fun/contact.html">
+                    <div class="duo">
+                        <div class="form-field">
+                            <label for="name" class="form-label">Nom</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="arrondissement" class="form-label">Arrondissement</label>
+                        <select id="arrondissement" name="arrondissement" class="form-control">
+                    <option value="1">1er arrondissement</option>
+                    <option value="2">2e arrondissement</option>
+                    <option value="3">3e arrondissement</option>
+                    <option value="4">4e arrondissement</option>
+                    <option value="5">5e arrondissement</option>
+                    <option value="6">6e arrondissement</option>
+                    <option value="7">7e arrondissement</option>
+                    <option value="8">8e arrondissement</option>
+                    <option value="9">9e arrondissement</option>
+                    <option value="10">10e arrondissement</option>
+                    <option value="11">11e arrondissement</option>
+                    <option value="12">12e arrondissement</option>
+                    <option value="13">13e arrondissement</option>
+                    <option value="14">14e arrondissement</option>
+                    <option value="15">15e arrondissement</option>
+                    <option value="16">16e arrondissement</option>
+                    <option value="17">17e arrondissement</option>
+                    <option value="18">18e arrondissement</option>
+                    <option value="19">19e arrondissement</option>
+                    <option value="20">20e arrondissement</option>
+                </select>
+            </div>
+
+            <fieldset>
+                <legend>Vous me contactez pour</legend>
+                <div class="choix">
+                    <label><input type="checkbox" name="need" value="Une formation"> Une formation</label>
+                    <label><input type="checkbox" name="need" value="Du développement"> Du développement</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Vous êtes</legend>
+                <div class="choix">
+                    <label for="debutant"><input type="radio" id="debutant" name="status" value="Débutant"> Débutant</label>
+                    <label for="professionnel"><input type="radio" id="professionnel" name="status" value="Professionnel"> Professionnel</label>
+                    <label for="autre"><input type="radio" id="autre" name="status" value="Autre"> Autre</label>
+                </div>
+            </fieldset>
+
+            <fieldset class="precision">
+                <legend>Précisez (prenez votre temps…)</legend>
+                <p class="discret">Il y a quelques réponses, faites défiler.</p>
+                <div class="defilement">
+                    <label><input type="radio" name="status_autre" value="Étudiant(e)"> Étudiant(e)</label>
+                    <label><input type="radio" name="status_autre" value="Lycéen(ne)"> Lycéen(ne)</label>
+                    <label><input type="radio" name="status_autre" value="Enseignant(e)"> Enseignant(e)</label>
+                    <label><input type="radio" name="status_autre" value="Recruteur / Recruteuse"> Recruteur / Recruteuse</label>
+                    <label><input type="radio" name="status_autre" value="Entreprise"> Entreprise</label>
+                    <label><input type="radio" name="status_autre" value="Association"> Association</label>
+                    <label><input type="radio" name="status_autre" value="Freelance"> Freelance</label>
+                    <label><input type="radio" name="status_autre" value="Parent d'élève"> Parent d'élève</label>
+                    <label><input type="radio" name="status_autre" value="Membre d'un jury"> Membre d'un jury</label>
+                    <label><input type="radio" name="status_autre" value="Simple curieux / curieuse"> Simple curieux / curieuse</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un de ma famille"> Quelqu'un de ma famille</label>
+                    <label><input type="radio" name="status_autre" value="Un(e) ami(e)"> Un(e) ami(e)</label>
+                    <label><input type="radio" name="status_autre" value="Retraité(e)"> Retraité(e)</label>
+                    <label><input type="radio" name="status_autre" value="En recherche d'emploi"> En recherche d'emploi</label>
+                    <label><input type="radio" name="status_autre" value="Le voisin qui perce le dimanche à 8h"> Le voisin qui perce le dimanche à 8h</label>
+                    <label><input type="radio" name="status_autre" value="Perdu(e), j'ai cliqué sur un lien au hasard"> Perdu(e), j'ai cliqué sur un lien au hasard</label>
+                    <label><input type="radio" name="status_autre" value="Un chat qui a marché sur le clavier"> Un chat qui a marché sur le clavier</label>
+                    <label><input type="radio" name="status_autre" value="Ma mère (salut maman)"> Ma mère (salut maman)</label>
+                    <label><input type="radio" name="status_autre" value="Ma mère qui raconte ce que j'ai dit en changeant 80 % des mots"> Ma mère qui raconte ce que j'ai dit en changeant 80 % des mots</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui a dit « demain je me lève tôt » (il ne s'est pas levé tôt)"> Quelqu'un qui a dit « demain je me lève tôt » (il ne s'est pas levé tôt)</label>
+                    <label><input type="radio" name="status_autre" value="L'appli qui met ma musique en pause dès que je l'ouvre"> L'appli qui met ma musique en pause dès que je l'ouvre</label>
+                    <label><input type="radio" name="status_autre" value="Mon compte épargne (rempli à 14h, vidé à 16h)"> Mon compte épargne (rempli à 14h, vidé à 16h)</label>
+                    <label><input type="radio" name="status_autre" value="Mon PC qui jure qu'il va faire tourner GTA 6"> Mon PC qui jure qu'il va faire tourner GTA 6</label>
+                    <label><input type="radio" name="status_autre" value="Un PC qui décolle dès que j'ouvre deux onglets"> Un PC qui décolle dès que j'ouvre deux onglets</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui dit « level up » à son anniversaire"> Quelqu'un qui dit « level up » à son anniversaire</label>
+                    <label><input type="radio" name="status_autre" value="Le « HHHouais » de quelqu'un qui n'a pas écouté la question"> Le « HHHouais » de quelqu'un qui n'a pas écouté la question</label>
+                    <label><input type="radio" name="status_autre" value="Un collègue qui dit « je te ping » dans la vraie vie"> Un collègue qui dit « je te ping » dans la vraie vie</label>
+                    <label><input type="radio" name="status_autre" value="« Au top », « parfait », « c'est noté » (je n'ai rien noté)"> « Au top », « parfait », « c'est noté » (je n'ai rien noté)</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui stresse parce qu'on n'a pas répondu depuis 17 secondes"> Quelqu'un qui stresse parce qu'on n'a pas répondu depuis 17 secondes</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui attend que ses abonnés brésiliens se réveillent pour tweeter"> Quelqu'un qui attend que ses abonnés brésiliens se réveillent pour tweeter</label>
+                    <label><input type="radio" name="status_autre" value="Un compte Twitter qui n'a jamais tweeté mais qui voit tout"> Un compte Twitter qui n'a jamais tweeté mais qui voit tout</label>
+                    <label><input type="radio" name="status_autre" value="Le goat autoproclamé qui n'a jamais été ratio (il a été ratio)"> Le goat autoproclamé qui n'a jamais été ratio (il a été ratio)</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui se douche le matin (débat ouvert, je ne juge pas… si)"> Quelqu'un qui se douche le matin (débat ouvert, je ne juge pas… si)</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui se douche le soir (le bon camp)"> Quelqu'un qui se douche le soir (le bon camp)</label>
+                    <label><input type="radio" name="status_autre" value="La famille qui se dispute pour savoir qui reçoit à Noël"> La famille qui se dispute pour savoir qui reçoit à Noël</label>
+                    <label><input type="radio" name="status_autre" value="Le tonton qui a un avis sur tout au repas de Noël"> Le tonton qui a un avis sur tout au repas de Noël</label>
+                    <label><input type="radio" name="status_autre" value="Le cousin qui « fait de la crypto »"> Le cousin qui « fait de la crypto »</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui met une musique que personne n'aime en soirée (c'était moi)"> Quelqu'un qui met une musique que personne n'aime en soirée (c'était moi)</label>
+                    <label><input type="radio" name="status_autre" value="Le gars qui garde l'aux toute la soirée"> Le gars qui garde l'aux toute la soirée</label>
+                    <label><input type="radio" name="status_autre" value="Le pote qui vient de découvrir une série que tout le monde a fini en 2019"> Le pote qui vient de découvrir une série que tout le monde a fini en 2019</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui a arrêté un animé à l'épisode 1 mais qui a un avis dessus"> Quelqu'un qui a arrêté un animé à l'épisode 1 mais qui a un avis dessus</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui dit « j'ai bien mangé » avant de reprendre du fromage"> Quelqu'un qui dit « j'ai bien mangé » avant de reprendre du fromage</label>
+                    <label><input type="radio" name="status_autre" value="Le GIF parfait pour répondre à un texto idiot"> Le GIF parfait pour répondre à un texto idiot</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui dit « merci » à ChatGPT au cas où les robots prennent le pouvoir"> Quelqu'un qui dit « merci » à ChatGPT au cas où les robots prennent le pouvoir</label>
+                    <label><input type="radio" name="status_autre" value="Une IA qui a répondu avec beaucoup trop d'assurance"> Une IA qui a répondu avec beaucoup trop d'assurance</label>
+                    <label><input type="radio" name="status_autre" value="Le captcha qui me demande si je suis humain (je doute maintenant)"> Le captcha qui me demande si je suis humain (je doute maintenant)</label>
+                    <label><input type="radio" name="status_autre" value="Un recruteur qui cherche un junior avec 8 ans d'expérience"> Un recruteur qui cherche un junior avec 8 ans d'expérience</label>
+                    <label><input type="radio" name="status_autre" value="Un post LinkedIn « Mon chien m'a appris le leadership »"> Un post LinkedIn « Mon chien m'a appris le leadership »</label>
+                    <label><input type="radio" name="status_autre" value="Un CEO de moi-même depuis 2019"> Un CEO de moi-même depuis 2019</label>
+                    <label><input type="radio" name="status_autre" value="Un « coach en mindset » qui vend une formation pour vendre des formations"> Un « coach en mindset » qui vend une formation pour vendre des formations</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui « ne fait que passer » depuis 2 heures"> Quelqu'un qui « ne fait que passer » depuis 2 heures</label>
+                    <label><input type="radio" name="status_autre" value="Le collègue qui répond « vu » à un mail"> Le collègue qui répond « vu » à un mail</label>
+                    <label><input type="radio" name="status_autre" value="Le « petit point rapide » de 1h30"> Le « petit point rapide » de 1h30</label>
+                    <label><input type="radio" name="status_autre" value="Une réunion qui aurait pu être un mail"> Une réunion qui aurait pu être un mail</label>
+                    <label><input type="radio" name="status_autre" value="Un mail « cordialement » écrit avec beaucoup de rage"> Un mail « cordialement » écrit avec beaucoup de rage</label>
+                    <label><input type="radio" name="status_autre" value="Le « je reviens vers vous » qui n'est jamais revenu"> Le « je reviens vers vous » qui n'est jamais revenu</label>
+                    <label><input type="radio" name="status_autre" value="Un « on se fait un resto un de ces quatre » (on ne le fera jamais)"> Un « on se fait un resto un de ces quatre » (on ne le fera jamais)</label>
+                    <label><input type="radio" name="status_autre" value="Le pote qui dit « je suis en bas » alors qu'il est encore sous la douche"> Le pote qui dit « je suis en bas » alors qu'il est encore sous la douche</label>
+                    <label><input type="radio" name="status_autre" value="Un « j'arrive dans 5 min » envoyé depuis mon lit"> Un « j'arrive dans 5 min » envoyé depuis mon lit</label>
+                    <label><input type="radio" name="status_autre" value="Un vocal de 7 minutes pour dire « ok »"> Un vocal de 7 minutes pour dire « ok »</label>
+                    <label><input type="radio" name="status_autre" value="Le « vu » sans réponse depuis mardi"> Le « vu » sans réponse depuis mardi</label>
+                    <label><input type="radio" name="status_autre" value="Un message « on peut parler ? » sans aucun contexte"> Un message « on peut parler ? » sans aucun contexte</label>
+                    <label><input type="radio" name="status_autre" value="Le « mdr » tapé avec un visage complètement neutre"> Le « mdr » tapé avec un visage complètement neutre</label>
+                    <label><input type="radio" name="status_autre" value="Mon temps d'écran : 9h42 par jour (je refuse d'en parler)"> Mon temps d'écran : 9h42 par jour (je refuse d'en parler)</label>
+                    <label><input type="radio" name="status_autre" value="Une vidéo « juste 5 minutes » qui a duré 3 heures"> Une vidéo « juste 5 minutes » qui a duré 3 heures</label>
+                    <label><input type="radio" name="status_autre" value="Un algorithme qui me connaît mieux que ma mère"> Un algorithme qui me connaît mieux que ma mère</label>
+                    <label><input type="radio" name="status_autre" value="Le « pov : » sans aucun point de vue"> Le « pov : » sans aucun point de vue</label>
+                    <label><input type="radio" name="status_autre" value="Un abonnement à 0,99 € que je paie depuis 2021 sans savoir à quoi"> Un abonnement à 0,99 € que je paie depuis 2021 sans savoir à quoi</label>
+                    <label><input type="radio" name="status_autre" value="Une série dont j'ai regardé 3 saisons en un week-end « pour voir »"> Une série dont j'ai regardé 3 saisons en un week-end « pour voir »</label>
+                    <label><input type="radio" name="status_autre" value="Le « êtes-vous toujours en train de regarder ? » qui me juge"> Le « êtes-vous toujours en train de regarder ? » qui me juge</label>
+                    <label><input type="radio" name="status_autre" value="Une mise à jour Windows bloquée à 99 %"> Une mise à jour Windows bloquée à 99 %</label>
+                    <label><input type="radio" name="status_autre" value="Le 47e onglet ouvert du navigateur"> Le 47e onglet ouvert du navigateur</label>
+                    <label><input type="radio" name="status_autre" value="Un mot de passe oublié pour la 12e fois"> Un mot de passe oublié pour la 12e fois</label>
+                    <label><input type="radio" name="status_autre" value="« Votre mot de passe ne peut pas être votre ancien mot de passe » (je le savais pas)"> « Votre mot de passe ne peut pas être votre ancien mot de passe » (je le savais pas)</label>
+                    <label><input type="radio" name="status_autre" value="Une imprimante qui détecte quand on est pressé"> Une imprimante qui détecte quand on est pressé</label>
+                    <label><input type="radio" name="status_autre" value="Un câble de chargeur qui marche qu'à un certain angle"> Un câble de chargeur qui marche qu'à un certain angle</label>
+                    <label><input type="radio" name="status_autre" value="Une clé USB retournée trois fois de suite"> Une clé USB retournée trois fois de suite</label>
+                    <label><input type="radio" name="status_autre" value="Une LED branchée à l'envers (classique)"> Une LED branchée à l'envers (classique)</label>
+                    <label><input type="radio" name="status_autre" value="Un bug qui disparaît quand on le montre à quelqu'un"> Un bug qui disparaît quand on le montre à quelqu'un</label>
+                    <label><input type="radio" name="status_autre" value="Un code qui marche et personne ne sait pourquoi"> Un code qui marche et personne ne sait pourquoi</label>
+                    <label><input type="radio" name="status_autre" value="Un « ça marchait sur mon ordi » assumé"> Un « ça marchait sur mon ordi » assumé</label>
+                    <label><input type="radio" name="status_autre" value="Le RER A à l'heure (oui, ça arrive, une fois)"> Le RER A à l'heure (oui, ça arrive, une fois)</label>
+                    <label><input type="radio" name="status_autre" value="« Suite à un incident voyageur, le trafic est interrompu »"> « Suite à un incident voyageur, le trafic est interrompu »</label>
+                    <label><input type="radio" name="status_autre" value="Le chauffeur de bus qui démarre quand je cours vers lui"> Le chauffeur de bus qui démarre quand je cours vers lui</label>
+                    <label><input type="radio" name="status_autre" value="Une trottinette électrique abandonnée dans un buisson"> Une trottinette électrique abandonnée dans un buisson</label>
+                    <label><input type="radio" name="status_autre" value="Un bouchon sur le périph' (SmartLine, au secours)"> Un bouchon sur le périph' (SmartLine, au secours)</label>
+                    <label><input type="radio" name="status_autre" value="Un terre-plein central qui rêve de bouger"> Un terre-plein central qui rêve de bouger</label>
+                    <label><input type="radio" name="status_autre" value="Un rond-point de campagne avec une statue de 4 mètres sans raison"> Un rond-point de campagne avec une statue de 4 mètres sans raison</label>
+                    <label><input type="radio" name="status_autre" value="Le GPS qui dit « faites demi-tour dès que possible » sur l'autoroute"> Le GPS qui dit « faites demi-tour dès que possible » sur l'autoroute</label>
+                    <label><input type="radio" name="status_autre" value="Le Parisien qui dit qu'il habite « à côté de Paris » (il habite à Melun)"> Le Parisien qui dit qu'il habite « à côté de Paris » (il habite à Melun)</label>
+                    <label><input type="radio" name="status_autre" value="Un Marseillais qui exagère juste un tout petit peu"> Un Marseillais qui exagère juste un tout petit peu</label>
+                    <label><input type="radio" name="status_autre" value="Un Breton qui dit qu'il ne pleut pas, c'est juste « du crachin »"> Un Breton qui dit qu'il ne pleut pas, c'est juste « du crachin »</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui met du beurre doux (un monstre)"> Quelqu'un qui met du beurre doux (un monstre)</label>
+                    <label><input type="radio" name="status_autre" value="Une chocolatine (pas un pain au chocolat, je suis là pour me battre)"> Une chocolatine (pas un pain au chocolat, je suis là pour me battre)</label>
+                    <label><input type="radio" name="status_autre" value="Un ananas sur une pizza (désolé)"> Un ananas sur une pizza (désolé)</label>
+                    <label><input type="radio" name="status_autre" value="Des pâtes au beurre comme seul talent culinaire"> Des pâtes au beurre comme seul talent culinaire</label>
+                    <label><input type="radio" name="status_autre" value="Une raclette en plein mois d'août"> Une raclette en plein mois d'août</label>
+                    <label><input type="radio" name="status_autre" value="Le « on prend juste un verre » qui finit à 4h du matin"> Le « on prend juste un verre » qui finit à 4h du matin</label>
+                    <label><input type="radio" name="status_autre" value="Une soirée où j'ai dit « je rentre tôt » (je suis pas rentré tôt)"> Une soirée où j'ai dit « je rentre tôt » (je suis pas rentré tôt)</label>
+                    <label><input type="radio" name="status_autre" value="Un adulte qui doit appeler la mutuelle (au secours)"> Un adulte qui doit appeler la mutuelle (au secours)</label>
+                    <label><input type="radio" name="status_autre" value="Un adulte qui fait une lessive à 23h parce qu'il a plus de chaussettes"> Un adulte qui fait une lessive à 23h parce qu'il a plus de chaussettes</label>
+                    <label><input type="radio" name="status_autre" value="La chaussette perdue de la machine à laver"> La chaussette perdue de la machine à laver</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui a acheté une plante pour « prendre soin de quelque chose » (RIP la plante)"> Quelqu'un qui a acheté une plante pour « prendre soin de quelque chose » (RIP la plante)</label>
+                    <label><input type="radio" name="status_autre" value="Un cactus en manque de câlins"> Un cactus en manque de câlins</label>
+                    <label><input type="radio" name="status_autre" value="La télécommande coincée dans le canapé"> La télécommande coincée dans le canapé</label>
+                    <label><input type="radio" name="status_autre" value="La lumière du frigo (personne ne m'a jamais vue éteinte)"> La lumière du frigo (personne ne m'a jamais vue éteinte)</label>
+                    <label><input type="radio" name="status_autre" value="Le bip du micro-ondes à 0:01"> Le bip du micro-ondes à 0:01</label>
+                    <label><input type="radio" name="status_autre" value="Le Lego posé au milieu du couloir à 2h du matin"> Le Lego posé au milieu du couloir à 2h du matin</label>
+                    <label><input type="radio" name="status_autre" value="Le moustique de 3h du matin"> Le moustique de 3h du matin</label>
+                    <label><input type="radio" name="status_autre" value="Une sieste « de 20 minutes » qui a duré 4 heures"> Une sieste « de 20 minutes » qui a duré 4 heures</label>
+                    <label><input type="radio" name="status_autre" value="Le réveil qui sonne pendant les vacances"> Le réveil qui sonne pendant les vacances</label>
+                    <label><input type="radio" name="status_autre" value="Un dimanche soir qui sent déjà le lundi"> Un dimanche soir qui sent déjà le lundi</label>
+                    <label><input type="radio" name="status_autre" value="Un vendredi 17h59"> Un vendredi 17h59</label>
+                    <label><input type="radio" name="status_autre" value="Un chat qui fait tomber un verre en me regardant dans les yeux"> Un chat qui fait tomber un verre en me regardant dans les yeux</label>
+                    <label><input type="radio" name="status_autre" value="Un chien qui croit que le facteur est son ennemi juré"> Un chien qui croit que le facteur est son ennemi juré</label>
+                    <label><input type="radio" name="status_autre" value="Un pigeon qui marche comme s'il avait un rendez-vous important"> Un pigeon qui marche comme s'il avait un rendez-vous important</label>
+                    <label><input type="radio" name="status_autre" value="Une mouette qui a volé mon sandwich (je ne lui en veux pas)"> Une mouette qui a volé mon sandwich (je ne lui en veux pas)</label>
+                    <label><input type="radio" name="status_autre" value="Un canard en plastique qui aide à débugger"> Un canard en plastique qui aide à débugger</label>
+                    <label><input type="radio" name="status_autre" value="Un hamster qui fait tourner le serveur"> Un hamster qui fait tourner le serveur</label>
+                    <label><input type="radio" name="status_autre" value="Une licorne en reconversion professionnelle"> Une licorne en reconversion professionnelle</label>
+                    <label><input type="radio" name="status_autre" value="Un extraterrestre qui a raté sa planète"> Un extraterrestre qui a raté sa planète</label>
+                    <label><input type="radio" name="status_autre" value="Un personnage principal (dans ma tête)"> Un personnage principal (dans ma tête)</label>
+                    <label><input type="radio" name="status_autre" value="Un PNJ de la vraie vie"> Un PNJ de la vraie vie</label>
+                    <label><input type="radio" name="status_autre" value="Le figurant n°3 dans la vie des autres"> Le figurant n°3 dans la vie des autres</label>
+                    <label><input type="radio" name="status_autre" value="Le vide intersidéral"> Le vide intersidéral</label>
+                    <label><input type="radio" name="status_autre" value="Rien du tout, je défile juste"> Rien du tout, je défile juste</label>
+                    <label><input type="radio" name="status_autre" value="Toujours en train de défiler…"> Toujours en train de défiler…</label>
+                    <label><input type="radio" name="status_autre" value="Encore là ? Impressionnant."> Encore là ? Impressionnant.</label>
+                    <label><input type="radio" name="status_autre" value="Courage, c'est presque fini"> Courage, c'est presque fini</label>
+                    <label><input type="radio" name="status_autre" value="J'ai menti, il en reste"> J'ai menti, il en reste</label>
+                    <label><input type="radio" name="status_autre" value="Une molette de souris à bout de souffle"> Une molette de souris à bout de souffle</label>
+                    <label><input type="radio" name="status_autre" value="Un pouce fatigué sur un écran de téléphone"> Un pouce fatigué sur un écran de téléphone</label>
+                    <label><input type="radio" name="status_autre" value="Quelqu'un qui a tout lu (respect)"> Quelqu'un qui a tout lu (respect)</label>
+                    <label><input type="radio" name="status_autre" value="Autre (mais vraiment autre)"> Autre (mais vraiment autre)</label>
+                </div>
+            </fieldset>
+
+            <div class="form-field">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+            </div>
+
+            <div class="form-field">
+                <label for="genre" class="form-label">Comment voulez-vous que je vous appelle ?</label>
+                <select id="genre" name="genre" class="form-control">
+                    <option value="mr">Monsieur</option>
+                    <option value="mrs">Madame</option>
+                    <option value="ms">Mademoiselle</option>
+                    <option value="majeste">Votre Majesté</option>
+                    <option value="altesse">Son Altesse Sérénissime</option>
+                    <option value="excellence">Votre Excellence</option>
+                    <option value="grandeur">Votre Grandeur</option>
+                    <option value="souverain">Votre Souveraineté</option>
+                    <option value="christcosmique">Le Christ Cosmique</option>
+                    <option value="empereur">Empereur de la Galaxie</option>
+                    <option value="seigneur">Seigneur Suprême du Temps et de l'Espace</option>
+                    <option value="souverain_univers">Souverain Absolu de l'Univers Connu</option>
+                    <option value="archiduc">Archiduc</option>
+                    <option value="divinite">Divinité Bienveillante</option>
+                    <option value="oracle">L'Oracle Omniscient</option>
+                    <option value="entite">Entité Cosmique Supérieure</option>
+                    <option value="boss">Le Boss Final</option>
+                    <option value="elu">L'Élu(e) de la Prophétie</option>
+                    <option value="caddie">Caddie avec la Roue qui Grince</option>
+                    <option value="chaise">Chaise de Bureau qui Descend Toute Seule</option>
+                    <option value="multiprise">Multiprise Cachée Derrière le Meuble</option>
+                    <option value="chargeur">Câble de Chargeur qui Marche qu'à un Certain Angle</option>
+                    <option value="cle_usb">Clé USB qu'on Met à l'Envers Trois Fois de Suite</option>
+                    <option value="imprimante">Imprimante qui Refuse d'Imprimer en Noir par Manque de Cyan</option>
+                    <option value="tupperware">Tupperware Sans Couvercle</option>
+                    <option value="couvercle">Couvercle de Tupperware Sans Boîte</option>
+                    <option value="chaussette_mouillee">Chaussette qui a Marché dans une Flaque d'Eau</option>
+                    <option value="feuille">Feuille A4 Coincée dans le Bac</option>
+                    <option value="biscuit">Biscuit Ramolli au Fond du Paquet</option>
+                    <option value="stylo">Stylo Bille qui Fuit dans la Poche</option>
+                    <option value="escalator">Escalator en Panne Transformé en Escalier</option>
+                    <option value="feu_rouge">Feu Rouge qui Passe au Vert Dès que tu Regardes ton Téléphone</option>
+                    <option value="porte">Porte Pousser avec une Poignée Tirer</option>
+                </select>
+            </div>
+
+            <div class="envoi">
+                <button type="submit" class="btn-solid theme-primary">Envoyer</button>
+                <p class="discret">Nom, email et message sont obligatoires.</p>
+            </div>
+        </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Manech Blossier. Tous droits réservés.</p>
+    </footer>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.js"></script>
+
+</body>
+</html>
