@@ -24,6 +24,46 @@ img {
   --bs-primary-border: #6B1E2E;
 }
 
+html[data-bs-theme="dark"] {
+  --creme: #1B1413;
+  --blanc-casse: #261D1B;
+  --beige: #2B201E;
+  --rose: #342123;
+  --bordeaux: #E2A3AF;
+  --or: #DFB963;
+  --encre: #F5ECE6;
+  --gris: #5C4B47;
+}
+
+html[data-bs-theme="dark"] .texte,
+html[data-bs-theme="dark"] .projet {
+  background-color: #5A1826;
+  color: #F5E7E7;
+}
+
+html[data-bs-theme="dark"] .texte p,
+html[data-bs-theme="dark"] .projet h2,
+html[data-bs-theme="dark"] .projet p {
+  color: #F5E7E7;
+}
+
+html[data-bs-theme="dark"] .btn-solid.theme-primary {
+  background-color: #5A1826;
+  border-color: var(--or);
+  color: #F5E7E7;
+}
+
+html[data-bs-theme="dark"] .btn-solid.theme-primary:hover {
+  background-color: var(--or);
+  border-color: var(--or);
+  color: #1B1413;
+}
+
+html[data-bs-theme="dark"] .formulaire .form-control {
+  background-color: var(--creme);
+  color: var(--encre);
+}
+
 body {
   font-family: "Libre Baskerville", Georgia, serif;
   font-size: 16px;
@@ -109,6 +149,24 @@ main {
   color: var(--bordeaux);
   border-bottom: 3px solid var(--bordeaux);
   background: transparent;
+}
+
+.theme {
+  padding: 8px 14px;
+  border: 2px solid var(--bordeaux);
+  border-radius: 999px;
+  background-color: var(--rose);
+  color: var(--bordeaux);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.theme:hover {
+  background-color: var(--or);
+  border-color: var(--or);
+  color: #2B1B17;
 }
 
 .btn-solid.theme-primary {
